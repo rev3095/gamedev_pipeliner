@@ -1,0 +1,7 @@
+.pilot-runs/
+node_modules/
+.env
+.env.*
+!.env.example
+__pycache__/
+.local-art/
